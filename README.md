@@ -1,3 +1,44 @@
+🎮 Roblox Game Development Skills for Antigravity
+A comprehensive collection of specialized AI Agent Skills designed to transform Google Antigravity into a professional Roblox game development environment.
+
+This ecosystem equips AI agents with specialized knowledge across the entire Roblox production pipeline, from initial game concepts and gameplay mechanics to advanced Luau programming, immersive environments, cinematic lighting, visual effects, multiplayer systems, and monetization.
+
+## ✨ What This Project Offers
+
+- **Game Design:** Engaging gameplay loops, progression systems, level design, and player retention.
+- **Luau Engineering:** Clean, modular, scalable, and maintainable Roblox code.
+- **3D Environments:** Detailed worlds, terrain, props, materials, and environmental storytelling.
+- **Visual Excellence:** Advanced lighting, atmosphere, particles, VFX, and cinematic presentation.
+- **UI/UX:** Professional interfaces, HUDs, inventories, shops, and responsive mobile layouts.
+- **Gameplay Systems:** Combat, NPC AI, physics, quests, procedural generation, and multiplayer.
+- **Monetization:** Gamepasses, Developer Products, virtual economies, and progression.
+- **Optimization:** Performance profiling, memory management, networking, and mobile optimization.
+- **Quality Assurance:** Testing, debugging, security, and release validation.
+
+## 🎯 Vision
+
+The goal is to create a reusable AI development ecosystem capable of supporting multiple Roblox game genres and production pipelines.
+
+Rather than relying on one general-purpose AI agent, this project organizes development knowledge into specialized skills that collaborate like departments within a professional game studio.
+
+**From the first prototype to a polished Roblox experience, the objective is to build games that look better, play better, and keep players coming back.**
+
+## 🛠️ Built For
+
+- Google Antigravity
+- Roblox Studio
+- Luau
+- Roblox Creator Hub
+
+## 📁 Structure
+
+All specialized skills are organized into individual folders, each containing its own `SKILL.md`, workflows, technical guidelines, and quality-control requirements.
+
+## 🚀 Philosophy
+
+**Don't just generate games. Build experiences worth playing.**
+
+
 # Roblox Game Development Skill Ecosystem
 
 A complete, studio-grade collection of **Google Antigravity Agent Skills** designed to operate like a professional Roblox game development studio — from initial concept and creative direction through engineering, art, UI, monetization, optimization, QA, and LiveOps.
